@@ -101,7 +101,7 @@ function Footer() {
               ))}
             </ul>
           </div>
-          <div className="footer__col">
+          <div className="footer__col footer__col--translations">
             <h4 className="footer__col-title">社区翻译版本</h4>
             <ul>
               {translations.map((l) => (

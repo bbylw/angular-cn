@@ -584,13 +584,102 @@ a {
   .nav__links {
     gap: 12px;
   }
+
+  /* 底部区域：收紧间距、优化双栏排布与触控体验 */
+  .section {
+    padding: 56px 20px;
+  }
+  .section__head {
+    margin-bottom: 32px;
+  }
+
+  .momentum {
+    margin-top: 44px;
+  }
+  .momentum__title {
+    font-size: 1.35rem;
+    margin-bottom: 18px;
+  }
+  .momentum__links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .momentum__link {
+    padding: 12px 10px;
+    font-size: 0.9rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .momentum__link:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .footer {
+    padding: 44px 20px calc(28px + env(safe-area-inset-bottom));
+  }
+  .footer__inner {
+    gap: 24px;
+  }
+  .footer__brand {
+    font-size: 1.08rem;
+  }
   .footer__cols {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+  .footer__col-title {
+    font-size: 0.75rem;
+    margin-bottom: 10px;
+  }
+  .footer__col ul {
+    gap: 6px;
+  }
+  .footer__col a {
+    display: inline-block;
+    padding: 4px 0;
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+  .footer__col--translations {
+    grid-column: 1 / -1;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .footer__col--translations ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 16px;
+  }
+  .footer__note {
+    font-size: 0.82rem;
+    line-height: 1.65;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .footer__copy {
+    font-size: 0.76rem;
+    line-height: 1.65;
   }
 }
 
 @media (max-width: 460px) {
+  .section {
+    padding: 48px 16px;
+  }
+  .footer {
+    padding: 38px 16px calc(24px + env(safe-area-inset-bottom));
+  }
   .footer__cols {
-    grid-template-columns: 1fr;
+    gap: 20px 12px;
+  }
+  .footer__col--translations ul {
+    gap: 6px 10px;
+  }
+  .momentum__link {
+    padding: 11px 8px;
+    font-size: 0.86rem;
   }
 }
