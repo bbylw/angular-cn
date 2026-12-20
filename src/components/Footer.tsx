@@ -38,6 +38,8 @@ const resources: FooterLink[] = [
 const translations: FooterLink[] = [
   { label: 'Azərbaycanca', href: 'https://angular.az/' },
   { label: 'Español', href: 'https://docs.angular.lat/' },
+  { label: 'Français', href: 'https://docs.angulardevs.fr/' },
+  { label: 'Oʻzbekcha', href: 'https://ilyoskhuja.github.io/angular-uz/' },
   { label: 'Türkçe', href: 'https://angular-docs.tr/' },
   { label: 'Русский', href: 'https://angular-docs.ru/' },
   { label: '한국어', href: 'https://angular.kr/' },
@@ -130,7 +132,7 @@ function Footer() {
           <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">
             CC BY 4.0
           </a>{' '}
-          授权。由 Angular 在 v22 构建。
+          授权。由 Angular 在 v22.3.4 构建（sha-91ccfbe）。
         </p>
       </div>
     </footer>
